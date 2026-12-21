@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StatusMat · Informativa sulla privacy</title>
+<meta name="description" content="Informativa sulla privacy di StatusMat, l'app di CrsLabs che mostra se i bancomat vicini funzionano.">
+<link rel="stylesheet" href="../stile.css">
+</head>
+<body>
+<header class="nav"><div class="in"><a class="marca" href="../">Crs<span>Labs</span></a><nav><a href="../#app">App</a></nav></div></header>
+<main>
+  <h1>Informativa sulla privacy di StatusMat</h1>
+  <p class="sotto">Ultimo aggiornamento: 21 dicembre 2026 · <a href="#en">English version below</a></p>
+  <p>StatusMat mostra gli sportelli bancomat vicini e se funzionano, grazie alle segnalazioni di chi li usa. Non ha account, non ha pubblicità e non usa servizi di analisi o di tracciamento. Le segnalazioni sono <b>anonime e pubbliche</b>.</p>
+  <h2>La tua posizione</h2>
+  <ul>
+    <li>La legge il telefono, solo con il tuo permesso e solo mentre usi l'app, per centrare la mappa e trovare gli sportelli vicini.</li>
+    <li>Per trovare gli sportelli l'app invia le coordinate della zona (con un raggio di 1,5 km) al servizio <b>Overpass</b> di OpenStreetMap (overpass-api.de). Per disegnare la mappa scarica le immagini della zona da <b>OpenStreetMap</b> (tile.openstreetmap.org). Come ogni sito, questi servizi ricevono il tuo indirizzo IP.</li>
+    <li>La posizione <b>non viene inviata a CrsLabs</b> e non viene salvata su nessun server. Sul telefono resta solo l'elenco degli sportelli trovati, per 6 ore, per non richiederlo ogni volta.</li>
+    <li>Se neghi il permesso, l'app mostra una zona predefinita e funziona lo stesso.</li>
+  </ul>
+  <h2>Le segnalazioni</h2>
+  <ul>
+    <li>Quando segnali uno sportello vengono salvati: lo sportello (il suo codice OpenStreetMap), lo stato che hai scelto, la nota se la scrivi (al massimo 140 caratteri) e l'ora, decisa dal server.</li>
+    <li>Gli altri utenti vedono <b>lo stato, la nota e l'ora</b>, mai chi ha segnalato. Non scrivere dati personali nelle note.</li>
+    <li>Insieme alla segnalazione viene salvato un <b>codice casuale del dispositivo</b>, creato dall'app e conservato sul telefono. Serve solo a impedire più segnalazioni dello stesso sportello dallo stesso telefono entro 2 minuti. Non contiene il tuo nome, il tuo numero o dati del telefono, e gli altri utenti non possono leggerlo.</li>
+    <li>Le segnalazioni sono salvate in un database gestito da <b>Supabase</b>, su server nell'Unione Europea. CrsLabs può leggerle e cancellarle, per esempio per togliere note offensive.</li>
+    <li>Una segnalazione conta per lo stato dello sportello per 3 ore, resta visibile per 24 ore e viene <b>cancellata dopo 7 giorni</b>.</li>
+  </ul>
+  <h2>Cosa resta sul telefono</h2>
+  <ul>
+    <li>Le impostazioni (tema, dimensione del testo, animazioni, aggiornamento, lingua), il codice casuale del dispositivo e l'elenco degli ultimi sportelli trovati.</li>
+  </ul>
+  <h2>Permessi di Android</h2>
+  <ul>
+    <li><b>Posizione</b>: per mostrare gli sportelli vicini a te.</li>
+    <li><b>Internet</b>: per la mappa, gli sportelli e le segnalazioni.</li>
+  </ul>
+  <h2>Cancellare i dati</h2>
+  <p>Per cancellare quello che c'è sul telefono, svuota i dati dell'app dalle impostazioni di Android oppure disinstallala. Le segnalazioni inviate sono anonime e si cancellano da sole dopo 7 giorni; se vuoi toglierne una prima, scrivici indicando lo sportello e l'ora.</p>
+  <h2>Contatti</h2>
+  <p>CrsLabs · <a href="mailto:crslabs.info@gmail.com">crslabs.info@gmail.com</a></p>
+  <hr>
+  <h1 id="en">StatusMat privacy policy</h1>
+  <p class="sotto">Last updated: 21 December 2026</p>
+  <p>StatusMat shows the nearby ATMs and whether they work, thanks to reports from the people who use them. It has no accounts, no ads and no analytics or tracking services. Reports are <b>anonymous and public</b>.</p>
+  <h2>Your location</h2>
+  <ul>
+    <li>The phone reads it, only with your permission and only while you use the app, to centre the map and find nearby ATMs.</li>
+    <li>To find ATMs the app sends the coordinates of the area (within a 1.5 km radius) to OpenStreetMap's <b>Overpass</b> service (overpass-api.de). To draw the map it downloads the area's images from <b>OpenStreetMap</b> (tile.openstreetmap.org). Like any website, these services receive your IP address.</li>
+    <li>Your location is <b>not sent to CrsLabs</b> and is not stored on any server. Only the list of ATMs found stays on the phone, for 6 hours, so it is not requested every time.</li>
+    <li>If you deny the permission, the app shows a default area and still works.</li>
+  </ul>
+  <h2>Reports</h2>
+  <ul>
+    <li>When you report an ATM, the app stores: the ATM (its OpenStreetMap code), the status you chose, your note if you write one (at most 140 characters) and the time, set by the server.</li>
+    <li>Other users see <b>the status, the note and the time</b>, never who reported it. Do not write personal details in notes.</li>
+    <li>A <b>random device code</b>, created by the app and kept on the phone, is stored with each report. It is only used to stop several reports of the same ATM from the same phone within 2 minutes. It contains no name, number or phone data, and other users cannot read it.</li>
+    <li>Reports are stored in a database run by <b>Supabase</b>, on servers in the European Union. CrsLabs can read and delete them, for example to remove offensive notes.</li>
+    <li>A report counts towards an ATM's status for 3 hours, stays visible for 24 hours and is <b>deleted after 7 days</b>.</li>
+  </ul>
+  <h2>What stays on the phone</h2>
+  <ul>
+    <li>Your settings (theme, text size, animations, refresh, language), the random device code and the list of the ATMs found last.</li>
+  </ul>
+  <h2>Android permissions</h2>
+  <ul>
+    <li><b>Location</b>: to show the ATMs near you.</li>
+    <li><b>Internet</b>: for the map, the ATMs and the reports.</li>
+  </ul>
+  <h2>Deleting your data</h2>
+  <p>To delete what is on the phone, clear the app's data in Android's settings or uninstall it. Reports you sent are anonymous and delete themselves after 7 days; to have one removed sooner, write to us with the ATM and the time.</p>
+  <h2>Contact</h2>
+  <p>CrsLabs · <a href="mailto:crslabs.info@gmail.com">crslabs.info@gmail.com</a></p>
+</main>
+<footer>© 2026 CrsLabs · <a href="../">crslabs.github.io</a></footer>
+</body>
+</html>
