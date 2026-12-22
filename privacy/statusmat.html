@@ -11,13 +11,13 @@
 <header class="nav"><div class="in"><a class="marca" href="../">Crs<span>Labs</span></a><nav><a href="../#app">App</a></nav></div></header>
 <main>
   <h1>Informativa sulla privacy di StatusMat</h1>
-  <p class="sotto">Ultimo aggiornamento: 21 dicembre 2026 · <a href="#en">English version below</a></p>
+  <p class="sotto">Ultimo aggiornamento: 22 dicembre 2026 · <a href="#en">English version below</a></p>
   <p>StatusMat mostra gli sportelli bancomat vicini e se funzionano, grazie alle segnalazioni di chi li usa. Non ha account, non ha pubblicità e non usa servizi di analisi o di tracciamento. Le segnalazioni sono <b>anonime e pubbliche</b>.</p>
   <h2>La tua posizione</h2>
   <ul>
     <li>La legge il telefono, solo con il tuo permesso e solo mentre usi l'app, per centrare la mappa e trovare gli sportelli vicini.</li>
-    <li>Per trovare gli sportelli l'app invia le coordinate della zona (con un raggio di 1,5 km) al servizio <b>Overpass</b> di OpenStreetMap (overpass-api.de; se è occupato, ai server Overpass gemelli overpass.kumi.systems e overpass.private.coffee). Per disegnare la mappa scarica le immagini della zona da <b>OpenStreetMap</b> (tile.openstreetmap.org); se scegli la mappa Satellite le scarica da <b>Esri</b> (server.arcgisonline.com). Se cerchi un comune o un indirizzo, il testo che scrivi viene inviato al servizio <b>Nominatim</b> di OpenStreetMap (nominatim.openstreetmap.org) per trovarne la posizione. Come ogni sito, questi servizi ricevono il tuo indirizzo IP.</li>
-    <li>La posizione <b>non viene inviata a CrsLabs</b> e non viene salvata su nessun server. Sul telefono resta solo l'elenco degli sportelli trovati, per 6 ore, per non richiederlo ogni volta.</li>
+    <li>Per trovare gli sportelli l'app invia le coordinate della zona (con un raggio di 1,5 km) al servizio <b>Overpass</b> di OpenStreetMap (overpass-api.de; se è occupato o lento, anche ai server Overpass gemelli overpass.kumi.systems e overpass.private.coffee). Per disegnare la mappa scarica le immagini della zona da <b>OpenStreetMap</b> (tile.openstreetmap.org); se scegli la mappa Satellite le scarica da <b>Esri</b> (server.arcgisonline.com). Se cerchi un comune o un indirizzo, il testo che scrivi viene inviato al servizio <b>Nominatim</b> di OpenStreetMap (nominatim.openstreetmap.org) per trovarne la posizione. Come ogni sito, questi servizi ricevono il tuo indirizzo IP.</li>
+    <li>La posizione <b>non viene inviata a CrsLabs</b> e non viene salvata su nessun server. Sul telefono resta solo l'elenco degli sportelli trovati nelle ultime zone visitate, per non più di 30 giorni, per non richiederlo ogni volta.</li>
     <li>Se neghi il permesso, l'app mostra una zona predefinita e funziona lo stesso.</li>
   </ul>
   <h2>Le segnalazioni</h2>
@@ -28,14 +28,16 @@
     <li>Le segnalazioni sono salvate in un database gestito da <b>Supabase</b>, su server nell'Unione Europea. CrsLabs può leggerle e cancellarle, per esempio per togliere note offensive.</li>
     <li>Una segnalazione conta per lo stato dello sportello per 3 ore, resta visibile per 24 ore e viene <b>cancellata dopo 7 giorni</b>.</li>
   </ul>
+  <h2>Problemi e idee inviati allo sviluppatore</h2>
+  <p>Dalle impostazioni puoi scrivere allo sviluppatore. L'app non invia nulla da sola: apre la tua app di posta con il messaggio pronto e sei tu a spedirlo, dal tuo indirizzo. Se scegli di allegare i dettagli tecnici, contengono la posizione approssimativa, il modello del telefono e l'elenco delle richieste fatte ai server.</p>
   <h2>Cosa resta sul telefono</h2>
   <ul>
-    <li>Le impostazioni (tema, dimensione del testo, animazioni, aggiornamento, lingua), il codice casuale del dispositivo e l'elenco degli ultimi sportelli trovati.</li>
+    <li>Le impostazioni (tema, dimensione del testo, animazioni, aggiornamento, lingua), il codice casuale del dispositivo e gli elenchi degli sportelli delle ultime zone visitate.</li>
   </ul>
   <h2>Permessi di Android</h2>
   <ul>
     <li><b>Posizione</b>: per mostrare gli sportelli vicini a te.</li>
-    <li><b>Internet</b>: per la mappa, gli sportelli e le segnalazioni.</li>
+    <li><b>Internet</b> e <b>stato della rete</b>: per la mappa, gli sportelli e le segnalazioni, e per avvisarti quando manca la connessione.</li>
   </ul>
   <h2>Cancellare i dati</h2>
   <p>Per cancellare quello che c'è sul telefono, svuota i dati dell'app dalle impostazioni di Android oppure disinstallala. Le segnalazioni inviate sono anonime e si cancellano da sole dopo 7 giorni; se vuoi toglierne una prima, scrivici indicando lo sportello e l'ora.</p>
@@ -43,13 +45,13 @@
   <p>CrsLabs · <a href="mailto:crslabs.info@gmail.com">crslabs.info@gmail.com</a></p>
   <hr>
   <h1 id="en">StatusMat privacy policy</h1>
-  <p class="sotto">Last updated: 21 December 2026</p>
+  <p class="sotto">Last updated: 22 December 2026</p>
   <p>StatusMat shows the nearby ATMs and whether they work, thanks to reports from the people who use them. It has no accounts, no ads and no analytics or tracking services. Reports are <b>anonymous and public</b>.</p>
   <h2>Your location</h2>
   <ul>
     <li>The phone reads it, only with your permission and only while you use the app, to centre the map and find nearby ATMs.</li>
-    <li>To find ATMs the app sends the coordinates of the area (within a 1.5 km radius) to OpenStreetMap's <b>Overpass</b> service (overpass-api.de; when it is busy, to the twin Overpass servers overpass.kumi.systems and overpass.private.coffee). To draw the map it downloads the area's images from <b>OpenStreetMap</b> (tile.openstreetmap.org); with the Satellite map it downloads them from <b>Esri</b> (server.arcgisonline.com). If you search for a town or an address, the text you type is sent to OpenStreetMap's <b>Nominatim</b> service (nominatim.openstreetmap.org) to find where it is. Like any website, these services receive your IP address.</li>
-    <li>Your location is <b>not sent to CrsLabs</b> and is not stored on any server. Only the list of ATMs found stays on the phone, for 6 hours, so it is not requested every time.</li>
+    <li>To find ATMs the app sends the coordinates of the area (within a 1.5 km radius) to OpenStreetMap's <b>Overpass</b> service (overpass-api.de; when it is busy or slow, also to the twin Overpass servers overpass.kumi.systems and overpass.private.coffee). To draw the map it downloads the area's images from <b>OpenStreetMap</b> (tile.openstreetmap.org); with the Satellite map it downloads them from <b>Esri</b> (server.arcgisonline.com). If you search for a town or an address, the text you type is sent to OpenStreetMap's <b>Nominatim</b> service (nominatim.openstreetmap.org) to find where it is. Like any website, these services receive your IP address.</li>
+    <li>Your location is <b>not sent to CrsLabs</b> and is not stored on any server. Only the list of ATMs found in the last areas visited stays on the phone, for no more than 30 days, so it is not requested every time.</li>
     <li>If you deny the permission, the app shows a default area and still works.</li>
   </ul>
   <h2>Reports</h2>
@@ -60,14 +62,16 @@
     <li>Reports are stored in a database run by <b>Supabase</b>, on servers in the European Union. CrsLabs can read and delete them, for example to remove offensive notes.</li>
     <li>A report counts towards an ATM's status for 3 hours, stays visible for 24 hours and is <b>deleted after 7 days</b>.</li>
   </ul>
+  <h2>Bugs and ideas sent to the developer</h2>
+  <p>From the settings you can write to the developer. The app sends nothing by itself: it opens your email app with the message ready and you send it, from your own address. If you choose to attach the technical details, they contain your approximate position, the phone model and the list of requests made to the servers.</p>
   <h2>What stays on the phone</h2>
   <ul>
-    <li>Your settings (theme, text size, animations, refresh, language), the random device code and the list of the ATMs found last.</li>
+    <li>Your settings (theme, text size, animations, refresh, language), the random device code and the lists of ATMs of the last areas visited.</li>
   </ul>
   <h2>Android permissions</h2>
   <ul>
     <li><b>Location</b>: to show the ATMs near you.</li>
-    <li><b>Internet</b>: for the map, the ATMs and the reports.</li>
+    <li><b>Internet</b> and <b>network state</b>: for the map, the ATMs and the reports, and to warn you when there is no connection.</li>
   </ul>
   <h2>Deleting your data</h2>
   <p>To delete what is on the phone, clear the app's data in Android's settings or uninstall it. Reports you sent are anonymous and delete themselves after 7 days; to have one removed sooner, write to us with the ATM and the time.</p>
