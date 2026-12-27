@@ -11,7 +11,7 @@
 <header class="nav"><div class="in"><a class="marca" href="../">Crs<span>Labs</span></a><nav><a href="../#app">App</a></nav></div></header>
 <main>
   <h1>Informativa sulla privacy di StatusMat</h1>
-  <p class="sotto">Ultimo aggiornamento: 22 dicembre 2026 · <a href="#en">English version below</a></p>
+  <p class="sotto">Ultimo aggiornamento: 27 dicembre 2026 · <a href="#en">English version below</a></p>
   <p>StatusMat mostra gli sportelli bancomat vicini e se funzionano, grazie alle segnalazioni di chi li usa. Non ha account, non ha pubblicità e non usa servizi di analisi o di tracciamento. Le segnalazioni sono <b>anonime e pubbliche</b>.</p>
   <h2>La tua posizione</h2>
   <ul>
@@ -25,6 +25,8 @@
     <li>Quando segnali uno sportello vengono salvati: lo sportello (il suo codice OpenStreetMap), lo stato che hai scelto, la nota se la scrivi (al massimo 140 caratteri) e l'ora, decisa dal server.</li>
     <li>Gli altri utenti vedono <b>lo stato, la nota e l'ora</b>, mai chi ha segnalato. Non scrivere dati personali nelle note.</li>
     <li>Insieme alla segnalazione viene salvato un <b>codice casuale del dispositivo</b>, creato dall'app e conservato sul telefono. Serve solo a impedire più segnalazioni dello stesso sportello dallo stesso telefono entro 2 minuti. Non contiene il tuo nome, il tuo numero o dati del telefono, e gli altri utenti non possono leggerlo.</li>
+    <li>Per fermare gli abusi, il server conta gli invii per indirizzo IP: conserva solo un'impronta cifrata dell'indirizzo, non leggibile dall'app, e la cancella dopo circa un giorno.</li>
+    <li>Puoi segnalare una nota offensiva. Dopo le segnalazioni di 3 persone la nota non è più visibile; di chi segnala si conserva la stessa impronta, finché resta la segnalazione (al massimo 7 giorni).</li>
     <li>Le segnalazioni sono salvate in un database gestito da <b>Supabase</b>, su server nell'Unione Europea. CrsLabs può leggerle e cancellarle, per esempio per togliere note offensive.</li>
     <li>Una segnalazione conta per lo stato dello sportello per 3 ore, resta visibile per 24 ore e viene <b>cancellata dopo 7 giorni</b>.</li>
   </ul>
@@ -45,7 +47,7 @@
   <p>CrsLabs · <a href="mailto:crslabs.info@gmail.com">crslabs.info@gmail.com</a></p>
   <hr>
   <h1 id="en">StatusMat privacy policy</h1>
-  <p class="sotto">Last updated: 22 December 2026</p>
+  <p class="sotto">Last updated: 27 December 2026</p>
   <p>StatusMat shows the nearby ATMs and whether they work, thanks to reports from the people who use them. It has no accounts, no ads and no analytics or tracking services. Reports are <b>anonymous and public</b>.</p>
   <h2>Your location</h2>
   <ul>
@@ -59,6 +61,8 @@
     <li>When you report an ATM, the app stores: the ATM (its OpenStreetMap code), the status you chose, your note if you write one (at most 140 characters) and the time, set by the server.</li>
     <li>Other users see <b>the status, the note and the time</b>, never who reported it. Do not write personal details in notes.</li>
     <li>A <b>random device code</b>, created by the app and kept on the phone, is stored with each report. It is only used to stop several reports of the same ATM from the same phone within 2 minutes. It contains no name, number or phone data, and other users cannot read it.</li>
+    <li>To stop abuse, the server counts submissions per IP address: it keeps only a scrambled fingerprint (hash) of the address, not readable by the app, and deletes it after about a day.</li>
+    <li>You can report an offensive note. After reports from 3 people the note is no longer shown; the same fingerprint of who reported it is kept as long as the report it refers to (at most 7 days).</li>
     <li>Reports are stored in a database run by <b>Supabase</b>, on servers in the European Union. CrsLabs can read and delete them, for example to remove offensive notes.</li>
     <li>A report counts towards an ATM's status for 3 hours, stays visible for 24 hours and is <b>deleted after 7 days</b>.</li>
   </ul>
